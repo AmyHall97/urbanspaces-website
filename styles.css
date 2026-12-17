@@ -443,12 +443,12 @@ p {
   flex-wrap: wrap;
   justify-content: center;
   gap: 20px;
-  max-width: 1080px;
+  max-width: 1140px;
   margin: 0 auto;
 }
 .tier {
-  flex: 0 1 340px;
-  max-width: 360px;
+  flex: 0 1 270px;
+  max-width: 270px;
 }
 @media (max-width: 679px) {
   .tier {
