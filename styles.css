@@ -439,18 +439,21 @@ p {
 
 /* ---------- Guide price cards (Page 2 only) ---------- */
 .tiers {
-  display: grid;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 20px;
-  grid-template-columns: 1fr;
+  max-width: 1080px;
+  margin: 0 auto;
 }
-@media (min-width: 680px) {
-  .tiers {
-    grid-template-columns: repeat(2, 1fr);
-  }
+.tier {
+  flex: 0 1 340px;
+  max-width: 360px;
 }
-@media (min-width: 1120px) {
-  .tiers {
-    grid-template-columns: repeat(4, 1fr);
+@media (max-width: 679px) {
+  .tier {
+    flex-basis: 100%;
+    max-width: none;
   }
 }
 .tier {
